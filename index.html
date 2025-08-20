@@ -1,0 +1,100 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Quarterly Earnings Report</title>
+
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css">
+    <link rel="stylesheet" href="dist/theme/black.css">
+
+    <link rel="stylesheet" href="plugin/highlight/monokai.css">
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <section>
+                <h2>Quarterly Earnings Report</h2>
+                <p>Presented by [23f3000971@ds.study.iitm.ac.in]</p>
+                <aside class="notes">
+                    This is a speaker note. We'll start by introducing the purpose of the report.
+                </aside>
+            </section>
+
+            <section data-markdown>
+                <script type="text/template">
+                    ## Key Highlights
+                    
+                    * **Revenue Growth**: We saw a significant increase in revenue this quarter.
+                    * **Profit Margins**: Profitability improved due to cost-saving measures.
+                    
+                    ---
+                    
+                    ### Q3 Performance
+                    
+                    | Metric | This Quarter | Last Quarter |
+                    |---|---|---|
+                    | Revenue | $50M | $45M |
+                    | Profit | $10M | $8M |
+                    
+                </script>
+                <aside class="notes">
+                    This slide, written in Markdown, presents a quick overview of our financial performance.
+                </aside>
+            </section>
+
+            <section>
+                <h3>Strategic Initiatives</h3>
+                <ul>
+                    <li class="fragment fade-in">Initiative 1: Market Expansion</li>
+                    <li class="fragment fade-in">Initiative 2: Product Innovation</li>
+                    <li class="fragment fade-in">Initiative 3: Customer Retention</li>
+                </ul>
+                <aside class="notes">
+                    Use these bullet points to discuss our three main strategic goals, revealing them one by one.
+                </aside>
+            </section>
+
+            <section>
+                <h3>Financial Model Snippet</h3>
+                <pre><code data-trim data-noescape>
+                    def calculate_roi(net_profit, total_investment):
+                        roi = (net_profit / total_investment) * 100
+                        return roi
+                </code></pre>
+                <aside class="notes">
+                    This code snippet is a simplified example of how we model Return on Investment. Note the syntax highlighting.
+                </aside>
+            </section>
+
+            <section>
+                <h3>Financial Formulas</h3>
+                <p>The formula for Compound Annual Growth Rate (CAGR) is:</p>
+                <p>$$CAGR = (\frac{EV}{BV})^{(\frac{1}{n})} - 1$$</p>
+                <ul>
+                    <li><p>$EV$ = Ending Value</p></li>
+                    <li><p>$BV$ = Beginning Value</p></li>
+                    <li><p>$n$ = Number of years</p></li>
+                </ul>
+                <aside class="notes">
+                    This slide explains the calculation of Compound Annual Growth Rate, a key metric for long-term investment performance.
+                </aside>
+            </section>
+        </div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.KaTeX ]
+        });
+    </script>
+</body>
+</html>
